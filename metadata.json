@@ -1,0 +1,7 @@
+{
+  "name": "수다장이 민",
+  "description": "어르신들을 위한 따측하고 친절한 음성 상담사 서비스입니다. 매일 10가지 건강 및 생활 관련 질문을 통해 어르신의 안부를 챙기고 소소한 대화를 나눕니다.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
